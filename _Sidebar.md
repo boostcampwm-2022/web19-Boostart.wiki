@@ -1,4 +1,4 @@
-# Boostart
+# [Boostart](https://github.com/boostcampwm-2022/web19-Boostart/wiki)
 ## 프로젝트
 1. 목표
 2. 기능 목록
