@@ -5,9 +5,9 @@
    - [백로그](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 - 기술 스택
 ## 그라운드 룰
-- [코어 타임](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
-- [컨벤션](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [오프라인 모임](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%AA%A8%EC%9E%84)
-- [호칭](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%ED%98%B8%EC%B9%AD)
+- [⏰ 코어 타임](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
+- [📎 컨벤션](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🙌 오프라인 모임](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%AA%A8%EC%9E%84)
+- [🗣 호칭](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%ED%98%B8%EC%B9%AD)
 ## 데일리 스크럼
 - [1주차 데일리 스크럼](https://github.com/boostcampwm-2022/web19-Boostart/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
