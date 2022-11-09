@@ -1,7 +1,7 @@
 # [Boostart](https://github.com/boostcampwm-2022/web19-Boostart/wiki)
 ## 프로젝트
 - [목표](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)
-- [기능 목록](https://github.com/boostcampwm-2022/web19-Boostart/wiki/프로젝트-기능-및-페이지-설계)
+- [기능 목록](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
    - [백로그](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 - UI
 - 기술 스택
