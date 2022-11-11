@@ -13,4 +13,4 @@
 ## 데일리 스크럼
 - [☀️ 1주차 데일리 스크럼](https://github.com/boostcampwm-2022/web19-Boostart/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## 회고
-- [🌙 1주차 회고](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%F0%9F%8C%99-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [🌙 1주차 회고](https://github.com/boostcampwm-2022/web19-Boostart/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
