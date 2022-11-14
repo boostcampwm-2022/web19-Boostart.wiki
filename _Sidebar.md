@@ -12,5 +12,6 @@
 - [🗣 호칭](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%ED%98%B8%EC%B9%AD)
 ## 데일리 스크럼
 - [☀️ 1주차 데일리 스크럼](https://github.com/boostcampwm-2022/web19-Boostart/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [☀️ 2주차 데일리 스크럼](https://github.com/boostcampwm-2022/web19-Boostart/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## 회고
 - [🌙 1주차 회고](https://github.com/boostcampwm-2022/web19-Boostart/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
