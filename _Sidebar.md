@@ -1,7 +1,7 @@
 # [Boostart](https://github.com/boostcampwm-2022/web19-Boostart/wiki)
 ## 프로젝트
-- [🏆 목표](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)
-- [✍️ 기능 목록](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
+- [🏆 소개](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+- [✍️ 기능](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
    - [🧩 백로그](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 - [🎨 UI](https://github.com/boostcampwm-2022/web19-Boostart/wiki/프로젝트-UI)
 - [🛠 기술 스택 및 아키텍처](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
