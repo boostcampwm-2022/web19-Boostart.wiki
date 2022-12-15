@@ -1,4 +1,4 @@
-# [Boostart](https://github.com/boostcampwm-2022/web19-Boostart/wiki/Boostart)
+# [Boostart](https://github.com/boostcampwm-2022/web19-Boostart/wiki)
 ## 프로젝트
 - [🤗 소개](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [✍️ 기능](https://github.com/boostcampwm-2022/web19-Boostart/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5)
